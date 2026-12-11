@@ -1,0 +1,41 @@
+# Vice City After Dark
+
+# Snapshots of the machine's settings (may contain hostnames, paths, history-adjacent data)
+backups/
+
+# Secrets / credentials — never commit, wherever they end up
+*.pem
+*.key
+*.p12
+*.kdbx
+.env
+.env.*
+*credentials*
+*secret*
+id_rsa*
+id_ed25519*
+
+# Machine-local configuration (environment names can be sensitive)
+environments.conf
+bash.conf
+!terminal/environments.conf.example
+!terminal/bash/bash.conf.example
+
+# Generated logs & reports
+reports/verify-*.txt
+# machine-specific install log
+reports/final-report.md
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+.DS_Store
+__pycache__/
+
+# Large binaries: re-downloadable, pinned by SHA-256 in the repo
+themes/gtk/vendor/*.tar.gz
+configs/extensions/cache/*.zip
+# Wallpaper originals are ~45 MB; uncomment to exclude them (or use Git LFS)
+# wallpapers/originals/*.png

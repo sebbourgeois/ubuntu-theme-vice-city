@@ -1,0 +1,48 @@
+{
+  "name": "Vice City After Dark",
+  "version": "1.0.0",
+  "description": "Central design tokens. Edit here, then run scripts/install.sh --only generate,apply to regenerate every derived config.",
+  "colors": {
+    "bg":         { "hex": "#100D18", "role": "Primary background (midnight black)" },
+    "bg_alt":     { "hex": "#1C1727", "role": "Secondary background (dark plum)" },
+    "surface":    { "hex": "#292035", "role": "Elevated surfaces (deep purple)" },
+    "pink":       { "hex": "#FF6BAA", "role": "Primary accent (neon pink)" },
+    "lavender":   { "hex": "#B794F6", "role": "Secondary accent (lavender)" },
+    "cyan":       { "hex": "#65D9EB", "role": "Information accent (electric cyan)" },
+    "peach":      { "hex": "#FFB88C", "role": "Warning accent (sunset peach)" },
+    "mint":       { "hex": "#70E1D2", "role": "Success accent (Miami mint)" },
+    "fg":         { "hex": "#F1E8F7", "role": "Primary text (soft white)" },
+    "fg_muted":   { "hex": "#A89BB5", "role": "Secondary text (muted lavender)" },
+    "red":        { "hex": "#FF5370", "role": "Error accent (coral red)" }
+  },
+  "derived": {
+    "border":       { "hex": "#3A2F4A", "role": "Hairline borders / separators (surface +8% lightness)" },
+    "selection":    { "hex": "#4A2E4F", "role": "Text selection background (pink 25% over bg)" },
+    "comment":      { "hex": "#6E6280", "role": "Comments, disabled text" },
+    "ansi_black":   { "hex": "#1C1727" },
+    "ansi_black_b": { "hex": "#4A3F5C" },
+    "ansi_white":   { "hex": "#D9CFE3" },
+    "ansi_white_b": { "hex": "#F1E8F7" },
+    "pink_b":       { "hex": "#FF8FC0" },
+    "lavender_b":   { "hex": "#CBB2FA" },
+    "cyan_b":       { "hex": "#8AE4F1" },
+    "peach_b":      { "hex": "#FFCBA8" },
+    "mint_b":       { "hex": "#94EADF" },
+    "red_b":        { "hex": "#FF7A90" }
+  },
+  "ansi": [
+    "ansi_black", "red", "mint", "peach", "lavender", "pink", "cyan", "ansi_white",
+    "ansi_black_b", "red_b", "mint_b", "peach_b", "lavender_b", "pink_b", "cyan_b", "ansi_white_b"
+  ],
+  "fonts": {
+    "interface": "Inter Variable 11",
+    "document": "Inter Variable 11",
+    "monospace": "JetBrains Mono 10.5",
+    "terminal": "Ubuntu Sans Mono 11 (+ JetBrainsMono Nerd Font icon fallback)"
+  },
+  "opacity": {
+    "terminal": 0.94,
+    "dock": 0.78,
+    "panel": 0.85
+  }
+}

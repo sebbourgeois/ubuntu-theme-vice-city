@@ -1,0 +1,7 @@
+# Vice City After Dark — personal Bash toggles.
+# Copy to ~/.config/vice-city/bash.conf (install.sh does this once) and edit. 1 = on, 0 = off.
+VCD_PROMPT=1        # Starship two-line prompt (0 = keep Ubuntu's default PS1)
+VCD_FZF_KEYS=1      # fzf: Ctrl-R history search, Ctrl-T file picker, Alt-C fuzzy cd
+VCD_ZOXIDE=1        # `z <dir>` / `zi` smart jumping (cd itself is unchanged)
+VCD_ALIASES=1       # bat, fd, lx, lt, ff (only added if the name is free)
+VCD_FASTFETCH=0     # show fastfetch when a local terminal opens

@@ -1,0 +1,17 @@
+WCAG 2.x contrast — Vice City After Dark palette (AA body text >= 4.5, AA large/UI >= 3.0)
+         fg on bg        16.13  AAA
+         fg on bg_alt    14.67  AAA
+         fg on surface   13.03  AAA
+   fg_muted on bg         7.34  AAA
+   fg_muted on bg_alt     6.68  AA
+   fg_muted on surface    5.93  AA
+       pink on bg         7.26  AAA
+   lavender on bg         7.85  AAA
+       cyan on bg        11.60  AAA
+       mint on bg        12.25  AAA
+      peach on bg        11.43  AAA
+        red on bg         6.15  AA
+         bg on pink       7.26  AAA
+         bg on red        6.15  AA
+         fg on selection  9.82  AAA
+    comment on bg         3.41  AA-large/UI

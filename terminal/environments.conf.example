@@ -1,0 +1,18 @@
+# Vice City After Dark — infrastructure environment classification
+# Installed to ~/.config/vice-city/environments.conf (machine-local, never committed).
+#
+# Used by the prompt for AWS profiles, Terraform workspaces and Kubernetes contexts.
+#   prod    = shown with a CORAL "⚠ PROD" badge
+#   nonprod = shown calmly in cyan/lavender
+#   anything that matches neither is shown in PEACH with a "?" — the prompt never
+#   assumes an environment is safe just because its name lacks "prod".
+#
+# Comma-separated shell globs (* and ?). Matching is case-sensitive. prod wins over nonprod.
+# After editing, run `vcd-env-reload` in any terminal (regenerates the Kubernetes rules).
+
+prod = *prod*, *prd*, *live*, *production*
+nonprod =
+
+# Examples:
+# prod    = acme-main, eks-eu-west-1-core, payments-*
+# nonprod = *-dev, *-sandbox, kind-*, minikube, docker-desktop, staging-*
